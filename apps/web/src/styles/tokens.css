@@ -1,0 +1,33 @@
+:root {
+  /* YONO Dashboard */
+  --sbi-purple: #662d91;
+  --sbi-purple-dark: #41145c;
+  --sbi-purple-light: #f4eef8;
+  --sbi-purple-hover: #7a3aab;
+  --sbi-magenta: #d40078;
+  --sbi-magenta-end: #9b1b6e;
+  --sbi-bg: #f4f4f7;
+  --sbi-card-radius: 12px;
+  --sbi-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  --sbi-container: 1280px;
+
+  /* SBI Online Login */
+  --sbi-blue: #1a63a3;
+  --sbi-blue-dark: #0d3d6b;
+  --sbi-blue-light: #e8f2fa;
+  --sbi-banner-start: #e8f4fc;
+  --sbi-banner-end: #b8daf0;
+
+  /* Layout */
+  --utility-bar-height: 36px;
+  --main-nav-height: 64px;
+  --sidebar-width: 280px;
+  --card-padding: 24px;
+  --mega-menu-width: 720px;
+
+  /* Text */
+  --text-primary: #1a1a2e;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+  --border-light: #e5e7eb;
+}

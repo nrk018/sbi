@@ -1,0 +1,17 @@
+{
+  "name": "sbi-yono",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=web",
+    "build": "npm run build --workspace=web",
+    "mcp": "npm run start --workspace=mcp-server",
+    "lint": "npm run lint --workspace=web"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

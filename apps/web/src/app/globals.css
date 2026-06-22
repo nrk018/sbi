@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@theme inline {
+  --color-sbi-purple: var(--sbi-purple);
+  --color-sbi-purple-dark: var(--sbi-purple-dark);
+  --color-sbi-purple-light: var(--sbi-purple-light);
+  --color-sbi-magenta: var(--sbi-magenta);
+  --color-sbi-blue: var(--sbi-blue);
+  --color-sbi-blue-dark: var(--sbi-blue-dark);
+  --color-sbi-bg: var(--sbi-bg);
+  --font-sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--sbi-bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.sbi-card {
+  background: white;
+  border-radius: var(--sbi-card-radius);
+  box-shadow: var(--sbi-shadow);
+}
+
+.sbi-container {
+  max-width: var(--sbi-container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
